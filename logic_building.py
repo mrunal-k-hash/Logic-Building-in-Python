@@ -8,9 +8,8 @@ for i in range(0, n - 1):
         if nums[i] + nums[j] == target:
             print([i, j])"""
 
-
 # isPalindrome
-
+"""
 x = 4554
 num = x
 reverse = 0
@@ -18,4 +17,18 @@ while num > 0:
     ld = num % 10
     reverse = reverse * 10 + ld
     num //= 10
-print(reverse == x)
+print(reverse == x)"""
+
+# roman numbers to integers
+values = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
+
+s = "MCMXCIV"
+n = len(s)
+total = 0
+
+for i in range(n):
+    if i < n - 1 and values[s[i]] < values[s[i + 1]]:
+        total -= values[s[i]]
+    else:
+        total += values[s[i]]
+print(total)
