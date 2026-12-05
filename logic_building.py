@@ -20,7 +20,7 @@ while num > 0:
 print(reverse == x)"""
 
 # roman numbers to integers
-values = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
+"""values = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
 
 s = "MCMXCIV"
 n = len(s)
@@ -31,4 +31,15 @@ for i in range(n):
         total -= values[s[i]]
     else:
         total += values[s[i]]
-print(total)
+print(total)"""
+
+
+# Shuffle the Array
+
+nums = [2, 5, 1, 3, 4, 7]
+n = 3
+ans = []
+for i in range(n):
+    ans.append(nums[i])
+    ans.append(nums[i + n])
+print(ans)
