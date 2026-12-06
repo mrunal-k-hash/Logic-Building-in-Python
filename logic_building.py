@@ -36,10 +36,27 @@ print(total)"""
 
 # Shuffle the Array
 
-nums = [2, 5, 1, 3, 4, 7]
+"""nums = [2, 5, 1, 3, 4, 7]
 n = 3
 ans = []
 for i in range(n):
     ans.append(nums[i])
     ans.append(nums[i + n])
-print(ans)
+print(ans)"""
+
+
+# Prefix
+strs = ["flower", "flow", "flight"]
+
+result = ""
+base = strs[0]
+
+for i in range(len(base)):
+    for word in strs[1:]:
+        if i >= len(word) or word[i] != base[i]:
+            print(result)
+            exit()
+
+    result += base[i]
+
+print(result)
