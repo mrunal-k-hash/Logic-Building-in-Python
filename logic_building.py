@@ -63,8 +63,8 @@ print(result)"""
 
 
 # Merge Two Sorted Lists
-list1 = [1, 2, 4]
-list2 = [1, 3, 4]
+list1 = [1, 2, 3, 4, 5, 6]
+list2 = [2, 3, 4, 5, 6, 7]
 result = []
 
 while list1 and list2:
@@ -74,4 +74,8 @@ while list1 and list2:
     else:
         result.append(list2[0])
         list2 = list2[1:]
+if list1:
+    result += list1
+else:
+    result += list2
 print(result)
