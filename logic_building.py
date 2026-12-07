@@ -46,7 +46,7 @@ print(ans)"""
 
 
 # Prefix
-strs = ["flower", "flow", "flight"]
+"""strs = ["flower", "flow", "flight"]
 
 result = ""
 base = strs[0]
@@ -59,4 +59,19 @@ for i in range(len(base)):
 
     result += base[i]
 
+print(result)"""
+
+
+# Merge Two Sorted Lists
+list1 = [1, 2, 4]
+list2 = [1, 3, 4]
+result = []
+
+while list1 and list2:
+    if list1[0] <= list2[0]:
+        result.append(list1[0])
+        list1 = list1[1:]
+    else:
+        result.append(list2[0])
+        list2 = list2[1:]
 print(result)
