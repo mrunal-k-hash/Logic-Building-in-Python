@@ -90,7 +90,7 @@ for i in range(len(nums)):
 
 
 # search insert position by binary search
-nums = [1, 2, 4, 5, 7, 8]
+"""nums = [1, 2, 4, 5, 7, 8]
 target = 3
 
 l = 0
@@ -104,4 +104,16 @@ while l <= r:
     else:
         print(mid)
         break
-print(l)
+print(l)"""
+
+
+# 26. Remove Duplicates from Sorted Array
+
+nums = [0, 0, 1, 1, 1, 2, 2, 3, 3, 4]
+n = len(nums)
+dupli = []
+
+for i in range(n):
+    if nums[i] not in dupli:
+        dupli.append(nums[i])
+print(dupli)
