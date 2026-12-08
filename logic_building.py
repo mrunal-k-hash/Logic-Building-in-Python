@@ -63,7 +63,7 @@ print(result)"""
 
 
 # Merge Two Sorted Lists
-list1 = [1, 2, 3, 4, 5, 6]
+"""list1 = [1, 2, 3, 4, 5, 6]
 list2 = [2, 3, 4, 5, 6, 7]
 result = []
 
@@ -78,4 +78,31 @@ if list1:
     result += list1
 else:
     result += list2
-print(result)
+print(result)"""
+
+# Search Insert Position
+"""nums = [1, 3, 5, 6]
+target = 5
+
+for i in range(len(nums)):
+    if nums[i] == target:
+        print(i)"""
+
+
+# search insert position by binary search
+nums = [1, 2, 4, 5, 7, 8]
+target = 3
+
+l = 0
+r = (len(nums)) - 1
+
+while l <= r:
+    mid = (l + r) // 2
+    if nums[mid] < target:
+        l = mid + 1
+    elif nums[mid] > target:
+        r = mid - 1
+    else:
+        print(mid)
+        break
+print(l)
