@@ -109,11 +109,43 @@ print(l)"""
 
 # 26. Remove Duplicates from Sorted Array
 
-nums = [0, 0, 1, 1, 1, 2, 2, 3, 3, 4]
+"""nums = [0, 0, 1, 1, 1, 2, 2, 3, 3, 4]
 n = len(nums)
 dupli = []
 
 for i in range(n):
     if nums[i] not in dupli:
         dupli.append(nums[i])
-print(dupli)
+print(dupli)"""
+
+
+# remove duplicate from sorted array (optimal sol)
+
+"""nums = [0, 0, 1, 1, 1, 2, 2, 3, 3, 4]
+
+n = len(nums)
+
+i = 0
+j = i + 1
+while j < n:
+    if nums[i] != nums[j]:
+        i = i + 1
+        nums[i], nums[j] = nums[j], nums[i]
+    j += 1
+print(nums)"""
+
+# 1071. Greatest Common Divisor of Strings
+
+str1 = "LEET"
+str2 = "CODE"
+cd = ""
+
+if str1 + str2 == str2 + str1:
+    n = min(len(str1), len(str2))
+
+    for i in range(n):
+        if str1[i] == str2[i]:
+            cd = cd + str1[i]
+    print(cd)
+else:
+    print("No common divisor")
