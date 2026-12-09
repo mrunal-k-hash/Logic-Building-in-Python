@@ -152,16 +152,31 @@ else:
 
 
 # 151. Reverse Words in a String
-s = "a good   example"
+"""s = "a good   example"
 "first we had to convert this string in into a list ,we will use .split() method"
-
 word = s.split()
 "output = ['a', 'good', 'example']"
-
 word.reverse()
 "output = ['example', 'good', 'a']"
-
 result = " ".join(word)
 "this statement will convert the list into a string only one space btw words , not in end or at start "
+print(result)"""
 
-print(result)
+
+# split the sentence
+
+"""s = "Python is easy to learn"
+
+n = s.split()
+print(n)"""
+
+
+"""# Handle extra spaces
+s = "  I   love   coding  "
+n = s.split()
+print(n)
+
+# Join using a hyphen
+words = ["2026", "12", "10"]
+result = "-".join(words)
+print(result)"""
