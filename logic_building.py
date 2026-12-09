@@ -136,7 +136,7 @@ print(nums)"""
 
 # 1071. Greatest Common Divisor of Strings
 
-str1 = "LEET"
+"""str1 = "LEET"
 str2 = "CODE"
 cd = ""
 
@@ -148,4 +148,20 @@ if str1 + str2 == str2 + str1:
             cd = cd + str1[i]
     print(cd)
 else:
-    print("No common divisor")
+    print("No common divisor")"""
+
+
+# 151. Reverse Words in a String
+s = "a good   example"
+"first we had to convert this string in into a list ,we will use .split() method"
+
+word = s.split()
+"output = ['a', 'good', 'example']"
+
+word.reverse()
+"output = ['example', 'good', 'a']"
+
+result = " ".join(word)
+"this statement will convert the list into a string only one space btw words , not in end or at start "
+
+print(result)
