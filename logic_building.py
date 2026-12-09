@@ -171,12 +171,12 @@ n = s.split()
 print(n)"""
 
 
-"""# Handle extra spaces
-s = "  I   love   coding  "
+# Handle extra spaces
+"""s = "  I   love   coding  "
 n = s.split()
-print(n)
+print(n)"""
 
 # Join using a hyphen
-words = ["2026", "12", "10"]
+"""words = ["2026", "12", "10"]
 result = "-".join(words)
 print(result)"""
