@@ -183,7 +183,7 @@ print(result)"""
 
 
 # 283. Move Zeroes
-nums = [0, 1, 0, 3, 12]
+"""nums = [0, 1, 0, 3, 12]
 temp = []
 
 for i in range(len(nums)):
@@ -193,4 +193,14 @@ for i in range(len(temp)):
     nums[i] = temp[i]
 for i in range(len(temp), len(nums)):
     nums[i] = 0
+print(nums)
+"""
+
+# 283. Move Zeroes (optimal sol)
+nums = [0, 1, 0, 3, 12]
+
+for i in range(len(nums)):
+    for j in range(i + 1, len(nums)):
+        if nums[i] == 0:
+            nums[i], nums[j] = nums[j], nums[i]
 print(nums)
