@@ -208,7 +208,7 @@ print(nums)"""
 
 # 392. Is Subsequence
 
-s = "adc"
+"""s = "adc"
 t = "ahbgdc"
 
 i = 0
@@ -223,4 +223,4 @@ while i < len(s) and j < len(t):
 if i == len(s):
     print(True)
 else:
-    print(False)
+    print(False)"""
