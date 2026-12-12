@@ -1,0 +1,10 @@
+{
+  "line": 201,
+  "text": "nums = [1,0, 0, 3, 12]",
+  "filePath": "logic_building.py",
+  "color": "yellow",
+  "offsetX": 123,
+  "type": "sticky",
+  "lineContent": "for i in range(len(nums)):",
+  "id": "cafd8515-e141-4114-bddc-5e2a7280c33f"
+}
