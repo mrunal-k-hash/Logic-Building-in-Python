@@ -228,7 +228,7 @@ else:
 
 # 11. Container With Most Water
 
-height = [1, 8, 6, 2, 5, 4, 8, 3, 7]
+"""height = [1, 8, 6, 2, 5, 4, 8, 3, 7]
 
 left = 0
 right = len(height) - 1
@@ -249,4 +249,29 @@ while left < right:
     else:
         right -= 1
 
-print(max_area)
+print(max_area)"""
+
+
+# max numbers of k - sum pairs
+
+nums = [3, 1, 3, 4, 3]
+nums.sort
+k = 6
+m = 0
+total = 0
+
+i = 0
+j = len(nums) - 1
+
+while i < j:
+    total = nums[i] + nums[j]
+
+    if total == k:
+        m = m + 1
+        i = i + 1
+        j = j - 1
+    elif total < k:
+        i = i + 1
+    else:
+        j = j - 1
+print(m)
