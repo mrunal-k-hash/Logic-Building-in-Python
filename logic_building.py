@@ -254,7 +254,7 @@ print(max_area)"""
 
 # max numbers of k - sum pairs
 
-nums = [3, 1, 3, 4, 3]
+"""nums = [3, 1, 3, 4, 3]
 nums.sort
 k = 6
 m = 0
@@ -274,4 +274,16 @@ while i < j:
         i = i + 1
     else:
         j = j - 1
-print(m)
+print(m)"""
+
+
+# Maximum Average Subarray I
+
+
+nums = [1, 12, -5, -6, 50, 3]
+k = 4
+total = []
+
+for i in range(len(nums) - k + 1):
+    total.append(sum(nums[i : i + k]) / k)
+print(max(total))
