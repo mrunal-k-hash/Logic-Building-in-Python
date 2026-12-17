@@ -290,7 +290,7 @@ print(max(total))"""
 
 
 # 1456. Maximum Number of Vowels in a Substring of Given Length
-s = "abciiidef"
+"""s = "abciiidef"
 k = 3
 maximum = 0
 
@@ -302,4 +302,4 @@ for i in range(len(n) - k + 1):
         if char in "aeiou":
             count += 1
     maximum = max(maximum, count)
-print(maximum)
+print(maximum)"""
