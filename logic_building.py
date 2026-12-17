@@ -280,10 +280,26 @@ print(m)"""
 # Maximum Average Subarray I
 
 
-nums = [1, 12, -5, -6, 50, 3]
+"""nums = [1, 12, -5, -6, 50, 3]
 k = 4
 total = []
 
 for i in range(len(nums) - k + 1):
     total.append(sum(nums[i : i + k]) / k)
-print(max(total))
+print(max(total))"""
+
+
+# 1456. Maximum Number of Vowels in a Substring of Given Length
+s = "abciiidef"
+k = 3
+maximum = 0
+
+n = list(s)
+
+for i in range(len(n) - k + 1):
+    count = 0
+    for char in n[i : i + k]:
+        if char in "aeiou":
+            count += 1
+    maximum = max(maximum, count)
+print(maximum)
