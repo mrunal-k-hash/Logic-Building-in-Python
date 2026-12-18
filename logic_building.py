@@ -305,9 +305,9 @@ for i in range(len(n) - k + 1):
 print(maximum)"""
 
 
-"""# 1004. Max Consecutive Ones III
+# '''1004. Max Consecutive Ones III
 
-nums = [1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0]
+"""nums = [1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0]
 k = 2
 
 
@@ -320,6 +320,23 @@ for i in range(len(nums)):
     for j in range(i, len(nums)):
         if nums[j] == 0:
             zero = zero + 1
+            if zero > k:
+                break
+            maxi = max(maxi, j - i + 1)
+print(maxi)"""
+
+
+# optimized sol
+
+"""nums = [1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0]
+k = 2
+maxi = 0
+
+for i in range(len(nums)):
+    zero = 0
+    for j in range(i, len(nums)):
+        if nums[j] == 0:
+            zero += 1
             if zero > k:
                 break
             maxi = max(maxi, j - i + 1)
