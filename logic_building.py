@@ -341,3 +341,21 @@ for i in range(len(nums)):
                 break
             maxi = max(maxi, j - i + 1)
 print(maxi)"""
+
+
+# 1493. Longest Subarray of 1's After Deleting One Element
+
+nums = [0, 1, 1, 1, 0, 1, 1, 0, 1]
+maxi = 0
+i = 0
+j = 0
+
+for i in range(len(nums)):
+    zero = 0
+    for j in range(i, len(nums)):
+        if nums[j] == 0:
+            zero += 1
+        if zero > 1:
+            break
+        maxi = max(maxi, j - i)
+print(maxi)
