@@ -345,7 +345,7 @@ print(maxi)"""
 
 # 1493. Longest Subarray of 1's After Deleting One Element
 
-nums = [0, 1, 1, 1, 0, 1, 1, 0, 1]
+"""'nums = [0, 1, 1, 1, 0, 1, 1, 0, 1]
 maxi = 0
 i = 0
 j = 0
@@ -358,4 +358,23 @@ for i in range(len(nums)):
         if zero > 1:
             break
         maxi = max(maxi, j - i)
-print(maxi)
+print(maxi)"""
+
+"""# 1732. Find the Highest Altitude
+
+gain = [-5, 1, 5, 0, -7]
+highest = 0
+maxi = 0
+
+for i in range(len(gain)):
+    highest = highest + gain[i]
+    maxi = max(maxi, highest)
+print(maxi)"""
+
+"""# 724. Find Pivot Index
+
+nums = [1, 7, 3, 6, 5, 6]
+
+for i in range(len(nums)):
+    if sum(nums[:i]) == sum(nums[i + 1 :]):
+        print(i)"""
