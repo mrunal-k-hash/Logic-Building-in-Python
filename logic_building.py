@@ -378,3 +378,22 @@ nums = [1, 7, 3, 6, 5, 6]
 for i in range(len(nums)):
     if sum(nums[:i]) == sum(nums[i + 1 :]):
         print(i)"""
+
+# 2215. Find the Difference of Two Arrays
+
+nums1 = [1, 2, 3]
+nums2 = [2, 4, 6]
+a = []
+b = []
+
+for i in range(len(nums1)):
+    if nums1[i] not in nums2:
+        a.append(nums1[i])
+
+
+for j in range(len(nums2)):
+    if nums2[j] not in nums1:
+        b.append(nums2[j])
+
+
+print([a, b])
